@@ -1,0 +1,115 @@
+.category-container {
+  padding: 1rem 0;
+}
+
+.category-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 1.5rem;
+}
+
+.category-title {
+  font-size: 2.2rem;
+  color: var(--accent-gold);
+}
+
+.category-subtitle {
+  color: var(--text-main);
+  margin-top: 0.5rem;
+}
+
+.category-filters {
+  display: flex;
+  gap: 1rem;
+}
+
+.mr-1 { margin-right: 0.25rem; }
+.mr-2 { margin-right: 0.5rem; }
+
+.case-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 2rem;
+}
+
+.case-card {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.case-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+.case-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.case-id {
+  font-family: monospace;
+  font-size: 0.9rem;
+  color: var(--text-main);
+  display: flex;
+  align-items: center;
+}
+
+.status-badge {
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.status-pending { color: #f59e0b; background: rgba(245, 158, 11, 0.1); }
+.status-closed { color: #10b981; background: rgba(16, 185, 129, 0.1); }
+.status-in-trial { color: var(--error); background: rgba(239, 68, 68, 0.1); }
+.status-review { color: #3b82f6; background: rgba(59, 130, 246, 0.1); }
+.status-mediation { color: #8b5cf6; background: rgba(139, 92, 246, 0.1); }
+
+.case-title {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  color: var(--text-light);
+}
+
+.case-meta {
+  font-size: 0.85rem;
+  color: var(--text-main);
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  row-gap: 0.5rem;
+}
+
+.meta-divider {
+  margin: 0 0.5rem;
+  color: var(--border-color);
+}
+
+.text-red {
+  color: var(--error);
+}
+
+.case-actions {
+  margin-top: auto;
+}
+
+@media (max-width: 768px) {
+  .category-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+  }
+}
